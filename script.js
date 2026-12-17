@@ -216,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Wait for fade to white, then redirect
         await wait(1500);
-        window.location.href = 'https://sites.google.com/view/sokrai';
+        window.location.href = 'https://seokschool.notion.site/3acbe9f122fa8066bfdfc48932c38276?v=3acbe9f122fa8081aeff000c5cb605d5&source=copy_link';
     };
 
     window.addEventListener('click', () => {
